@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Notes on production recommender systems.">
+    <title>Recommender systems in production - Kailun Zheng</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark">KZ</span>
+          <span>Kailun Zheng</span>
+        </a>
+        <div class="nav-links">
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#career">Career</a>
+          <a href="../index.html#notebook">Notebook</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content" class="article-shell">
+      <article class="article">
+        <p class="eyebrow">Production systems</p>
+        <h1>Recommender systems in production</h1>
+        <p class="article-meta">Draft note by Kailun Zheng</p>
+        <p>
+          Production recommendation work is model work plus systems work. Feature freshness, fallback behavior, index quality, online latency, monitoring, and debugging tools all shape whether a model improvement reaches users.
+        </p>
+        <p>
+          A healthy iteration loop makes failures observable. The team should be able to explain score distribution shifts, feature missingness, candidate pool changes, experiment movement, and rollback conditions without guessing.
+        </p>
+        <a class="text-link" href="../index.html#notebook">Back to notebook</a>
+      </article>
+    </main>
+  </body>
+</html>

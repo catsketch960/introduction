@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Kailun Zheng's personal homepage and research lab notebook for recommender systems, ranking, and applied machine learning.">
+    <meta property="og:title" content="Kailun Zheng - Research Lab Notebook">
+    <meta property="og:description" content="Personal homepage and notes on recommender systems, ranking, and applied ML systems.">
+    <meta property="og:type" content="website">
+    <title>Kailun Zheng - Research Lab Notebook</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Kailun Zheng homepage">
+          <span class="brand-mark">KZ</span>
+          <span>Kailun Zheng</span>
+        </a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#career">Career</a>
+          <a href="#notebook">Notebook</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Research Lab Notebook</p>
+          <h1 id="hero-title">Kailun Zheng</h1>
+          <p class="hero-subtitle">Recommender Systems, Ranking, and Applied Machine Learning</p>
+          <p class="hero-text">
+            I work on large-scale recommendation algorithms and production ranking systems. I received my master's degree from Wuhan University and have built recommendation and machine learning systems across JD, Baidu, Bilibili, and Shopee.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="button primary" href="#notebook">Read notes</a>
+            <a class="button secondary" href="#career">View career</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/recommender-lab.svg" alt="Diagram of retrieval, ranking, evaluation, serving, and feedback loops in a recommender system.">
+        </figure>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Recommendation algorithms in production systems</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            My work sits at the intersection of retrieval, ranking, evaluation, and online systems. I care about models that survive production constraints: latency, stability, feedback loops, and measurable business impact.
+          </p>
+          <dl class="facts">
+            <div>
+              <dt>Education</dt>
+              <dd>Master's degree, Wuhan University</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Recommender Systems, Ranking, Applied ML</dd>
+            </div>
+            <div>
+              <dt>Current</dt>
+              <dd>Shopee, 2021-present</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section career" id="career" aria-labelledby="career-title">
+        <div class="section-heading">
+          <p class="eyebrow">Career</p>
+          <h2 id="career-title">Industry path</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span class="year">2016-2017</span>
+            <div>
+              <h3>JD</h3>
+              <p>Early career experience in large-scale internet systems and applied algorithms.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2017-2020</span>
+            <div>
+              <h3>Baidu</h3>
+              <p>Worked in a deep machine learning environment with strong search, recommendation, and infrastructure culture.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2020-2021</span>
+            <div>
+              <h3>Bilibili</h3>
+              <p>Built experience around content recommendation, user behavior modeling, and fast product iteration.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2021-present</span>
+            <div>
+              <h3>Shopee</h3>
+              <p>Working on recommendation and ranking systems for large-scale e-commerce scenarios.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section notebook" id="notebook" aria-labelledby="notebook-title">
+        <div class="section-heading">
+          <p class="eyebrow">Notebook</p>
+          <h2 id="notebook-title">Recent technical notes</h2>
+        </div>
+        <div class="post-grid">
+          <article class="post-card">
+            <p class="post-kicker">Retrieval and ranking</p>
+            <h3><a href="posts/retrieval-ranking-notes.html">A practical mental model for retrieval and ranking</a></h3>
+            <p>Notes on separating candidate generation, scoring, calibration, and system constraints in recommender systems.</p>
+          </article>
+          <article class="post-card">
+            <p class="post-kicker">Evaluation</p>
+            <h3><a href="posts/online-evaluation.html">Online evaluation beyond a single metric</a></h3>
+            <p>How to reason about guardrail metrics, long-term user value, and the gap between offline scores and live behavior.</p>
+          </article>
+          <article class="post-card">
+            <p class="post-kicker">Production systems</p>
+            <h3><a href="posts/recommender-systems-in-production.html">Recommender systems in production</a></h3>
+            <p>Thoughts on latency budgets, feature freshness, monitoring, and reliable iteration for ranking models.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Open to technical conversations</h2>
+        </div>
+        <p>
+          This site collects notes on recommender systems, ranking, online experiments, and applied machine learning engineering.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; <span id="year">2026</span> Kailun Zheng. Built as a static research notebook.</p>
+    </footer>
+  </body>
+</html>

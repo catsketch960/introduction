@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Notes on online evaluation for recommender systems.">
+    <title>Online evaluation beyond a single metric - Kailun Zheng</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark">KZ</span>
+          <span>Kailun Zheng</span>
+        </a>
+        <div class="nav-links">
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#career">Career</a>
+          <a href="../index.html#notebook">Notebook</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content" class="article-shell">
+      <article class="article">
+        <p class="eyebrow">Evaluation</p>
+        <h1>Online evaluation beyond a single metric</h1>
+        <p class="article-meta">Draft note by Kailun Zheng</p>
+        <p>
+          Online evaluation should combine primary metrics with guardrails. A ranking change can improve one visible number while hurting freshness, fairness, latency, seller exposure, or long-term user retention.
+        </p>
+        <p>
+          The practical question is whether the experiment changes user experience in a durable way. That requires reading metric movement with confidence intervals, segment breakdowns, launch context, and monitoring signals after rollout.
+        </p>
+        <a class="text-link" href="../index.html#notebook">Back to notebook</a>
+      </article>
+    </main>
+  </body>
+</html>
